@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="394" viewBox="0 0 960 394" role="img" aria-labelledby="title desc">
+  <title id="title">同一次落笔，提前 20 ms 换手势 · Switching poses 20 ms earlier on the same drop</title>
+  <desc id="desc">Seed 845239. Start 36 holds pose 7 for 120 ms. Start 37 holds it for 100 ms. Only the second run passes the one-minute test. Each box represents 20 ms.</desc>
+  <rect width="960" height="394" rx="24" fill="#0b1725"/>
+  <g font-family="Arial, Helvetica, 'Microsoft YaHei', 'Noto Sans CJK SC', sans-serif" fill="#f7faff" text-anchor="middle">
+  <g font-size="24" fill="#c8d8eb">
+    <text x="96" y="48">起点 · Start</text>
+    <text x="408" y="48">手势编号 · Pose number</text>
+    <text x="789" y="48">结果 · Outcome</text>
+  </g>
+  <g transform="translate(0 105)">
+    <text x="96" y="11" font-size="42" font-weight="bold">36</text>
+    <rect x="191" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="246" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="301" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="356" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="411" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="466" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="521" y="-29" width="49" height="58" rx="8" fill="#ffc578"/>
+    <rect x="576" y="-29" width="49" height="58" rx="8" fill="#ffc578"/>
+    <g fill="#0f2230" font-size="30" font-weight="bold">
+      <text x="215.5" y="11">7</text>
+      <text x="270.5" y="11">7</text>
+      <text x="325.5" y="11">7</text>
+      <text x="380.5" y="11">7</text>
+      <text x="435.5" y="11">7</text>
+      <text x="490.5" y="11">7</text>
+      <text x="545.5" y="11">8</text>
+      <text x="600.5" y="11">8</text>
+    </g>
+    <path d="M192 40v7h322v-7" fill="none" stroke="#7ad9d0" stroke-width="2.8"/>
+    <text x="353" y="76" font-size="24" fill="#92e5dd">120 ms</text>
+    <text x="789" y="-1" font-size="31" font-weight="bold">0.97 s 触地</text>
+    <text x="789" y="34" font-size="23" fill="#c8d8eb">Fell at 0.97 s</text>
+  </g>
+  <g transform="translate(0 243)">
+    <text x="96" y="11" font-size="42" font-weight="bold">37</text>
+    <rect x="191" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="246" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="301" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="356" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="411" y="-29" width="49" height="58" rx="8" fill="#7ad9d0"/>
+    <rect x="466" y="-29" width="49" height="58" rx="8" fill="#ffc578"/>
+    <rect x="521" y="-29" width="49" height="58" rx="8" fill="#ffc578"/>
+    <rect x="576" y="-29" width="49" height="58" rx="8" fill="#ffc578"/>
+    <g fill="#0f2230" font-size="30" font-weight="bold">
+      <text x="215.5" y="11">7</text>
+      <text x="270.5" y="11">7</text>
+      <text x="325.5" y="11">7</text>
+      <text x="380.5" y="11">7</text>
+      <text x="435.5" y="11">7</text>
+      <text x="490.5" y="11">8</text>
+      <text x="545.5" y="11">8</text>
+      <text x="600.5" y="11">8</text>
+    </g>
+    <path d="M192 40v7h267v-7" fill="none" stroke="#7ad9d0" stroke-width="2.8"/>
+    <text x="325.5" y="76" font-size="24" fill="#92e5dd">100 ms</text>
+    <text x="789" y="-1" font-size="31" font-weight="bold">转满 60 s</text>
+    <text x="789" y="34" font-size="23" fill="#c8d8eb">Passed 60 s</text>
+  </g>
+  <text x="480" y="364" font-size="23" fill="#c8d8eb">每格 20 ms · 20 ms per tick　　 落笔种子 · Seed 845239</text>
+  </g>
+</svg>
